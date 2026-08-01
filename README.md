@@ -88,4 +88,4 @@ pip install pandas numpy matplotlib seaborn scikit-learn tensorflow joblib
 
 ## Author
 
-AJ — AI/ML Internship Program
+Adeel Jameel — AI/ML Internship Program
